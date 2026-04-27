@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Default launcher icon for older devices -->
+    <mipmap name="ic_launcher">@drawable/ic_launcher_foreground</mipmap>
+    <mipmap name="ic_launcher_round">@drawable/ic_launcher_foreground</mipmap>
+</resources>
