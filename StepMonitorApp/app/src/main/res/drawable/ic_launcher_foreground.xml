@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Walking person icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,36c-4.4,0 -8,3.6 -8,8s3.6,8 8,8s8,-3.6 8,-8S58.4,36 54,36z"/>
+    
+    <!-- Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,52c-2.2,0 -4,1.8 -4,4v16c0,2.2 1.8,4 4,4s4,-1.8 4,-4V56C58,53.8 56.2,52 54,52z"/>
+    
+    <!-- Left leg -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,72l-8,12c-1.2,1.8 -0.7,4.3 1.1,5.5s4.3,0.7 5.5,-1.1L54,72z"/>
+    
+    <!-- Right leg -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,72l8,12c1.2,1.8 0.7,4.3 -1.1,5.5s-4.3,0.7 -5.5,-1.1L54,72z"/>
+    
+    <!-- Left arm -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,56l-10,6c-1.9,1.1 -2.6,3.6 -1.4,5.5s3.6,2.6 5.5,1.4L54,56z"/>
+    
+    <!-- Right arm -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,56l10,6c1.9,1.1 2.6,3.6 1.4,5.5s-3.6,2.6 -5.5,1.4L54,56z"/>
+    
+    <!-- Step counter icon (circle with steps) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,30c-2.2,0 -4,1.8 -4,4v8h-8c-2.2,0 -4,1.8 -4,4s1.8,4 4,4h8v8c0,2.2 1.8,4 4,4s4,-1.8 4,-4v-8h8c2.2,0 4,-1.8 4,-4s-1.8,-4 -4,-4h-8v-8C82,31.8 80.2,30 78,30z"/>
+</vector>
